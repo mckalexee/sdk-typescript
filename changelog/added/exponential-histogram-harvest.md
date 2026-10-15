@@ -1,0 +1,1 @@
+**Experimental**: The OpenTelemetry metrics exporter can export every histogram as an OpenTelemetry exponential histogram, which Prometheus-compatible backends store as a native histogram, via `telemetryOptions.metrics.otel.histogramAggregation`. Explicit buckets remain the default, and the option cannot be combined with `histogramBucketOverrides`.
